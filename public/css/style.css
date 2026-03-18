@@ -1,0 +1,345 @@
+
+.bg-red{
+  /* color: rgb(26, 108, 81); */
+    color: rgb(232, 90, 166);
+    /* color: rgb(118, 118, 197); */
+    font-family: "Poppins", sans-serif;
+    
+}
+
+
+.bg-gray{
+    background-color:lightslategray
+    ;
+    font-family: "Poppins", sans-serif;
+}
+.bg-darkgray{
+    background-color: lightslategray;
+    font-family: "Poppins", sans-serif;
+}
+.bg-pink{
+background-color: rgb(241, 227, 229);
+z-index: 10;
+
+}
+.bg-fa{
+  color: silver;
+}
+
+.navbar-nav .nav-item {
+  
+    margin-right: 20px;
+    font-family: "Poppins", sans-serif; 
+  }
+  
+  .navbar-nav .dropdown-menu .dropdown-item {
+    margin: 5px 0; 
+    font-family: "Poppins", sans-serif;
+  }
+  .navbar-brand img {
+    width: 80px;
+    height: 80px;
+    font-family: "Poppins", sans-serif;
+  }
+  .fa-shopping-cart {
+    margin-left: 20px; 
+  }
+  #searchbar{
+    
+    width: 500px;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 20px 0 0 20px;
+      border: 2px solid lightslategray;
+      background-color: transparent; 
+      outline: none;
+       font-family: "Poppins", sans-serif;
+      
+
+      
+      
+}
+.card:hover{
+  filter: brightness(1.1);
+  
+
+}
+
+/* video */
+
+*{
+  margin: 0;padding: 0;
+  box-sizing: border-box;
+  outline: none; border: none;
+  text-decoration: none;
+
+ 
+} 
+
+ html{
+  font-size: 92%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  overflow-x: hidden;
+}
+
+.about{
+  
+  padding:2rem 9%;
+}
+.heading{
+  text-align: center;
+  font-size: 2rem;
+  color:#333;
+  padding: 1rem;
+  margin: 2rem 0;
+  background: rgba(255,51,153,.05);
+}
+.heading span{
+  color: var(--green);
+}
+
+.about .row{
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 2rem 0;
+  padding-bottom: 3rem;
+}
+
+.about .row .video-container{
+  flex: 1 1 40rem;
+  position: relative;
+
+}
+.about .row .video-container video{
+  width:100%;
+  border: 1.5rem solid #fff;
+  border-radius: .5rem;
+  box-shadow: 0.5rem 1rem rgba(0, 0, 0, .1);
+  height:100%;
+  object-fit: cover;
+}
+
+.about .row .video-container h3{
+  position: absolute;
+  top:50%;transform: translateY(-50%) ;
+  font-size:3rem ;
+  color: #333;
+  background: #fff;
+  width: 96%;
+  padding: 1rem 2rem;
+  text-align: center;
+  mix-blend-mode: screen;
+
+}
+.video-container2{
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  margin-left: 8.5rem;
+
+}
+.about .row .content{
+  flex: 1 1 40rem;
+}
+.about .row .content h3{
+  font-size: 2rem;
+  color:#333;
+}
+.about .row .content p{
+  font-size: 1rem;
+  color:#18171799;
+  padding: 4rem 1;
+  padding-top: 1rem;
+  line-height: 1.5;
+  font-family: "Poppins", sans-serif;
+}
+/* video */
+
+
+
+/* Review Section Start */
+.section-header{
+  margin: 50px 100px;
+ 
+}
+.testimonials-content{
+  
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  gap: 2.5rem;
+  margin: 0 150px;
+
+
+}
+.testimonials-container{
+  max-width: 500px;
+  padding: 0 40px;
+  
+  
+}
+ 
+.testimonials-item{
+  width: 350px;
+   padding: 40px 60px;
+  border-radius: 8px;
+   background-color: white;
+
+}
+.testimonials-item img{
+  max-width: 80px;
+  border-radius: 50px;
+  margin-right: 20px;
+  vertical-align: middle;
+  
+
+}
+.textbox{
+  font-family:  "Poppins", sans-serif;
+  line-height: 30px;
+  
+
+  
+  
+}
+
+/* Footer Section Start */
+.site-footer {
+  background-color: #222;
+  color: #ccc;
+  padding: 60px 20px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid #444;
+  padding-bottom: 40px;
+  margin-bottom: 20px;
+}
+
+.footer-logo-section {
+  flex: 1 1 250px;
+  margin-bottom: 20px;
+}
+
+.footer-logo-link {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.footer-logo {
+  max-width: 150px;
+}
+
+.footer-description {
+  font-size: 0.9rem;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+.footer-navigation,
+.footer-contact,
+.footer-newsletter {
+  flex: 1 1 200px;
+  margin-bottom: 20px;
+}
+
+.footer-nav-heading,
+.footer-contact-heading,
+.footer-newsletter-heading {
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-nav-links,
+.footer-contact-info {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-nav-link {
+  display: block;
+  color: #bbb;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-nav-link:hover {
+  color: #e85aa6;
+}
+
+.footer-contact-info {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.footer-newsletter-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-newsletter-input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 3px;
+  font-size: 0.9rem;
+}
+
+.footer-newsletter-button {
+  padding: 10px;
+  background-color: #e85aa6;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+.footer-newsletter-button:hover {
+  background-color: #d14998;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: 20px;
+}
+
+.footer-social-media {
+  margin-bottom: 15px;
+}
+
+.footer-social-icon {
+  margin: 0 10px;
+  color: #ccc;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.footer-social-icon:hover {
+  color: #e85aa6;
+}
+
+.footer-bottom-text {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+/* Footer Section End */
+
+/* Review Section End */
+
+
